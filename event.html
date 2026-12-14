@@ -14,7 +14,105 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <h1 style="text-align:center;">
+        Academic Calendar 2026
+    </h1>
+
+    <div id="calendar"></div>
+    <!--items scaped from the belmont abbey website. -->
+    <script>
+
+        const events = [
+            // events for november
+            {
+                month: "November",
+                date: "November 3",
+                event: "Spring pre-registration begins for seniors"
+            },
+            {
+                month: "November",
+                date: "November 4",
+                event: "Spring pre-registration for juniors"
+            },
+            {
+                month: "November",
+                date: "November 5",
+                event: "Spring pre-registration for sophomores"
+            },
+            {
+                month: "November",
+                date: "November 6",
+                event: "Spring pre-registration for freshmen"
+            },
+            {
+                month: "November",
+                date: "November 25-29",
+                event: "Thanksgiving Break - No Classes"
+            },
+
+            // events for december
+            {
+                month: "December",
+                date: "December 1",
+                event: "Spring 2027 Payment Due"
+            },
+            {
+                month: "December",
+                date: "December 3",
+                event: "Last day of TR 8-week II classes"
+            },
+            {
+                month: "December",
+                date: "December 4",
+                event: "Last day of 16-week classes"
+            },
+            {
+                month: "December",
+                date: "December 7",
+                event: "Final Exams Begin"
+            },
+            {
+                month: "December",
+                date: "December 8",
+                event: "Feast of the Immaculate Conception - No Exams"
+            },
+            {
+                month: "December",
+                date: "December 15",
+                event: "Residence Halls Close"
+            },
+            {
+                month: "December",
+                date: "December 17",
+                event: "Final Grades Due at Noon"
+            }
+        ];
+
+        const calendar = document.getElementById("calendar");
+
+        ["November", "December"].forEach(month => {
+
+            calendar.innerHTML += `
+                <h2 class="month">${month} 2026</h2>
+            `;
+
+            events
+                .filter(item => item.month === month)
+                .forEach(item => {
+
+                    calendar.innerHTML += `
+                        <div class="event">
+                            <strong>${item.date}</strong>
+                            <p>${item.event}</p>
+                        </div>
+                    `;
+
+                });
+
+        });
+
+    </script>
+
 </body>
 <footer>
     
