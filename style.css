@@ -29,6 +29,12 @@ body {
     background-repeat: no-repeat;
 
 }
+body p {
+    display: flexbox;
+    justify-content: center;
+    border: thick 10px;
+    background-color: yellow;
+}
 footer{
     display: flex;
     border: double 20px black;
@@ -40,3 +46,4 @@ footer{
     height: 10%;
     background-color: white;
 }
+
