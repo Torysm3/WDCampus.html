@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css" />
     <img href="/images/BA logo.jpeg">
+    
+
     <nav>
         <a href="index.html">Home</a>
         <a href="/event.html">Events</a>
-        <a href="/map.html">Map</a>
+        
         
     </nav>
     <title>Document</title>
@@ -20,98 +22,22 @@
 
     <div id="calendar"></div>
     <!--items scaped from the belmont abbey website. -->
-    <script>
+<h1>November 2026</h1>
 
-        const events = [
-            // events for november
-            {
-                month: "November",
-                date: "November 3",
-                event: "Spring pre-registration begins for seniors"
-            },
-            {
-                month: "November",
-                date: "November 4",
-                event: "Spring pre-registration for juniors"
-            },
-            {
-                month: "November",
-                date: "November 5",
-                event: "Spring pre-registration for sophomores"
-            },
-            {
-                month: "November",
-                date: "November 6",
-                event: "Spring pre-registration for freshmen"
-            },
-            {
-                month: "November",
-                date: "November 25-29",
-                event: "Thanksgiving Break - No Classes"
-            },
+<p>November 3 - Spring Registration</p>
+<p>November 4 - Spring Registration</p>
+<p>November 5 - Spring Registration</p>
+<p>November 6 - Spring Registration</p>
+<p>November 25-29 - Thanksgiving Break</p>
 
-            // events for december
-            {
-                month: "December",
-                date: "December 1",
-                event: "Spring 2027 Payment Due"
-            },
-            {
-                month: "December",
-                date: "December 3",
-                event: "Last day of TR 8-week II classes"
-            },
-            {
-                month: "December",
-                date: "December 4",
-                event: "Last day of 16-week classes"
-            },
-            {
-                month: "December",
-                date: "December 7",
-                event: "Final Exams Begin"
-            },
-            {
-                month: "December",
-                date: "December 8",
-                event: "Feast of the Immaculate Conception - No Exams"
-            },
-            {
-                month: "December",
-                date: "December 15",
-                event: "Residence Halls Close"
-            },
-            {
-                month: "December",
-                date: "December 17",
-                event: "Final Grades Due at Noon"
-            }
-        ];
+<h1>December 2026</h1>
 
-        const calendar = document.getElementById("calendar");
-
-        ["November", "December"].forEach(month => {
-
-            calendar.innerHTML += `
-                <h2 class="month">${month} 2026</h2>
-            `;
-
-            events
-                .filter(item => item.month === month)
-                .forEach(item => {
-
-                    calendar.innerHTML += `
-                        <div class="event">
-                            <strong>${item.date}</strong>
-                            <p>${item.event}</p>
-                        </div>
-                    `;
-
-                });
-
-        });
-
-    </script>
+<p>December 1 - Spring Payment Due</p>
+<p>December 3 - Last day of classes</p>
+<p>December 7 - Final Exams Begin</p>
+<p>December 8 - No Exams</p>
+<p>December 15 - Residence Halls Close at 12:00 PM</p>
+<p>December 17 - Final Grades Due at 12:00 PM</p>
 
 </body>
 <footer>

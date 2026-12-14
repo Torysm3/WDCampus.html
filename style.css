@@ -47,3 +47,9 @@ footer{
     background-color: white;
 }
 
+script {
+    display: flex;
+    justify-content: center;
+    border: double;
+    border-color: black;
+} 
